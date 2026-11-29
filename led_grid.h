@@ -47,7 +47,7 @@ class led_grid : public led_array {
 
 		//IF A MASK IS PROVIDED, USE IT
 		if (mask) {
-			for (auto y=0; y<led_height; y++) {
+			for (int y=0; y<led_height; y++) {
 				grid_mask[y]	= (y & 0x01)
 								? (reverseBits(mask[y]) >> led_width)
 								: (mask[y]);
@@ -57,11 +57,11 @@ class led_grid : public led_array {
 		//OTHERWISE, ASSUME A SQUARE MASK
 		} else {
 			uint32_t fill = 0x00000000;
-			for (auto x=0; x<led_width; x++) {
+			for (int x=0; x<led_width; x++) {
 				fill |= (1 << x);
 			}
 
-			for (auto y=0; y<led_height; y++) {
+			for (int y=0; y<led_height; y++) {
 				grid_mask[y]	= (y & 0x01)
 								? (reverseBits(fill) >> led_width)
 								: (fill);
