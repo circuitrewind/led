@@ -109,6 +109,7 @@ class led {
 	INLINE void begin() {
 		intr_disable();
 		pinMode(_pin, OUTPUT);
+		clock();
 	}
 
 
