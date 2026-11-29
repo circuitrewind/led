@@ -186,7 +186,7 @@ class led_array : public led {
 	INLINE void add(uint8_t r, uint8_t g, uint8_t b) { add(color_t(r, g, b)); }
 
 	INLINE void add(color_t color) {
-		for (auto i=0; i<total(); i++) {
+		for (int i=0; i<total(); i++) {
 			_array[i].add(color);
 		}
 	}
@@ -201,7 +201,7 @@ class led_array : public led {
 	INLINE void sub(uint8_t r, uint8_t g, uint8_t b) { sub(color_t(r, g, b)); }
 
 	INLINE void sub(color_t color) {
-		for (auto i=0; i<total(); i++) {
+		for (int i=0; i<total(); i++) {
 			_array[i].sub(color);
 		}
 	}
@@ -216,7 +216,7 @@ class led_array : public led {
 	INLINE void screen(uint8_t r, uint8_t g, uint8_t b) { screen(color_t(r, g, b)); }
 
 	INLINE void screen(color_t color) {
-		for (auto i=0; i<total(); i++) {
+		for (int i=0; i<total(); i++) {
 			_array[i].screen(color);
 		}
 	}
@@ -231,7 +231,7 @@ class led_array : public led {
 	INLINE void multiply(uint8_t r, uint8_t g, uint8_t b) { multiply(color_t(r, g, b)); }
 
 	INLINE void multiply(color_t color) {
-		for (auto i=0; i<total(); i++) {
+		for (int i=0; i<total(); i++) {
 			_array[i].multiply(color);
 		}
 	}
